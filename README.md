@@ -1,14 +1,6 @@
 I'm passionate about software development and building practical software solutions. With a background in Quality Assurance, I'm currently developing my skills in Backend Development with C# and .NET. I enjoy continuous learning, exploring new technologies, and understanding how software systems are designed and built.
 
-##🚀 About Me
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif"
-    alt="Night Coding"
-    width="320"
-  />
-</div>
+🚀 About Me
 
 💻 Passionate about software development and building practical solutions.
 
