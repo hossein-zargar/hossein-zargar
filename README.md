@@ -1,7 +1,13 @@
 I'm passionate about software development and building practical software solutions. With a background in Quality Assurance, I'm currently developing my skills in Backend Development with C# and .NET. I enjoy continuous learning, exploring new technologies, and understanding how software systems are designed and built.
 
 🚀 About Me
-
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/8af87fe1-ec83-468a-a2ba-d133747e841c"
+    alt="DANGER"
+    width="650"
+  />
+</p>
 💻 Passionate about software development and building practical solutions.
 
 🌱 Always eager to learn, explore new technologies, and expand my technical knowledge.
